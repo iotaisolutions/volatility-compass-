@@ -1,0 +1,118 @@
+.vc-initiatives {
+  color-scheme: light;
+  --surface-1: #fcfcfb;
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #898781;
+  --border: rgba(11, 11, 11, 0.1);
+  --accent: #256abf;
+
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--text-primary);
+  background: var(--surface-1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .vc-initiatives {
+    color-scheme: dark;
+    --surface-1: #1a1a19;
+    --text-primary: #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted: #898781;
+    --border: rgba(255, 255, 255, 0.1);
+    --accent: #6da7ec;
+  }
+}
+
+:root[data-theme="dark"] .vc-initiatives {
+  color-scheme: dark;
+  --surface-1: #1a1a19;
+  --text-primary: #ffffff;
+  --text-secondary: #c3c2b7;
+  --text-muted: #898781;
+  --border: rgba(255, 255, 255, 0.1);
+  --accent: #6da7ec;
+}
+
+.vc-initiatives__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.vc-initiatives__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.vc-initiatives__export {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--surface-1);
+  background: var(--accent);
+  border: none;
+  border-radius: 4px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.vc-initiatives__export:hover {
+  filter: brightness(1.08);
+}
+
+.vc-initiatives__export:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.vc-initiatives__table {
+  border-collapse: collapse;
+  font-size: 12px;
+  width: 100%;
+}
+
+.vc-initiatives__table th,
+.vc-initiatives__table td {
+  border-bottom: 1px solid var(--border);
+  padding: 6px 8px;
+  text-align: left;
+}
+
+.vc-initiatives__table th {
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.vc-initiatives__table td:last-child,
+.vc-initiatives__table th:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.vc-initiatives__priority {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 3px;
+  color: var(--text-primary);
+}
+
+.vc-initiatives__priority--critical,
+.vc-initiatives__priority--high {
+  background: #d03b3b;
+  color: #ffffff;
+}
+
+.vc-initiatives__priority--medium {
+  background: #fab219;
+  color: #0b0b0b;
+}
+
+.vc-initiatives__priority--low {
+  background: var(--border);
+  color: var(--text-secondary);
+}
