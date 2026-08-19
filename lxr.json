@@ -1,6 +1,6 @@
 {
-  "reportId": "volatility-compass-v1",
-  "displayName": "Volatility Compass v1",
+  "reportId": "volatility-compass-v2",
+  "displayName": "Volatility Compass v2",
   "workspaceId": "CustomCodeChallenge08",
   "entryPoint": "index.html"
 }
